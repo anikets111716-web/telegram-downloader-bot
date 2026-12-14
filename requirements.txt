@@ -1,0 +1,5 @@
+python-telegram-bot[webhooks]==21.10
+yt-dlp>=2025.11.12
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-dotenv>=1.0,<2

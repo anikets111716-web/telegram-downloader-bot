@@ -1,1 +1,1 @@
-
+"""Telegram downloader application."""
